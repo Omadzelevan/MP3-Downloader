@@ -1,0 +1,28 @@
+# Caddyfile for a host-installed Caddy in front of docker compose.
+#
+#   1. Set DOMAIN and SITE_URL in .env, and TRUST_PROXY=true.
+#   2. sudo caddy run --config Caddyfile --envfile .env
+#
+# Caddy obtains and renews HTTPS certificates automatically. Replace
+# freetune.example.com with your real domain via the DOMAIN variable.
+
+{$DOMAIN:freetune.example.com} {
+	encode zstd gzip
+
+	reverse_proxy 127.0.0.1:3000 {
+		header_up X-Real-IP {remote_host}
+		header_up X-Forwarded-Proto {scheme}
+	}
+
+	header {
+		-Server
+		Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+
+	log {
+		output file /var/log/caddy/freetune-access.log
+		format json
+	}
+}

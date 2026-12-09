@@ -1,0 +1,65 @@
+name: freetune
+
+x-app: &app
+  image: freetune-app:latest
+  build:
+    context: .
+    dockerfile: Dockerfile
+    args:
+      YTDLP_VERSION: ${YTDLP_VERSION:-2026.12.06}
+  env_file:
+    - .env
+  environment:
+    NODE_ENV: production
+    PORT: "3000"
+    REDIS_URL: redis://redis:6379
+    DOWNLOAD_DIR: /data/downloads
+    LOG_DIR: /data/logs
+  volumes:
+    - downloads:/data/downloads
+    - logs:/data/logs
+  depends_on:
+    redis:
+      condition: service_healthy
+  restart: unless-stopped
+  security_opt:
+    - no-new-privileges:true
+
+services:
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--save", "60", "1"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+  web:
+    <<: *app
+    command: ["npm", "start"]
+    ports:
+      # Bound to localhost by default. Put Caddy or Nginx in front for HTTPS.
+      - "127.0.0.1:3000:3000"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 20s
+      start_period: 60s
+      retries: 3
+
+  worker:
+    <<: *app
+    command: ["node", "dist/worker.cjs"]
+    healthcheck:
+      disable: true
+
+volumes:
+  redis-data:
+  downloads:
+  logs:
