@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "FreeTune — lawful audio from CC and authorized videos",
+    "title": "MP3 Downloader — lawful audio from CC and authorized videos",
     "description": "Convert Creative Commons Attribution YouTube videos, or videos you own or have permission to download, into MP3 or M4A audio. Attribution is embedded automatically. Files are deleted after 30 minutes."
   },
   "common": {
-    "brand": "FreeTune",
+    "brand": "MP3 Downloader",
     "tagline": "Lawful audio downloads",
     "skipToContent": "Skip to main content",
     "loading": "Loading…",
@@ -26,7 +26,7 @@
     "badge": "Creative Commons & authorized content only",
     "title": "Turn licensed video into clean audio.",
     "titleAccent": "Legally.",
-    "subtitle": "Paste a YouTube link. FreeTune checks the license, converts the audio, embeds attribution, and deletes the file automatically after 30 minutes.",
+    "subtitle": "Paste a YouTube link. MP3 Downloader checks the license, converts the audio, embeds attribution, and deletes the file automatically after 30 minutes.",
     "legalNote": "Downloads are limited to Creative Commons Attribution videos, or videos you own or have the rights holder's permission to download.",
     "urlLabel": "YouTube video link",
     "urlPlaceholder": "https://www.youtube.com/watch?v=…",
@@ -51,7 +51,7 @@
     "faq4Question": "Are there limits?",
     "faq4Answer": "Yes: 20 minutes maximum duration, 250 MB maximum file size, no playlists, and 5 downloads per IP address per hour. Every download is protected by Cloudflare Turnstile.",
     "sidebarTitle": "Legal by design",
-    "sidebarText": "No bypass tools, no fake buttons, no hidden downloads. FreeTune refuses content that is not CC BY or explicitly authorized.",
+    "sidebarText": "No bypass tools, no fake buttons, no hidden downloads. MP3 Downloader refuses content that is not CC BY or explicitly authorized.",
     "sidebarLimitTitle": "Service limits",
     "sidebarLimit1": "Maximum 20 minutes per video",
     "sidebarLimit2": "5 downloads per IP per hour",
@@ -164,7 +164,7 @@
     "englishGoverns": "This translation is provided for convenience. The English version governs."
   },
   "dmca": {
-    "intro": "FreeTune respects copyright. If you believe content processed through this service infringes your rights, use the form below or email us. We remove or disable access to infringing material and may suspend repeat infringers.",
+    "intro": "MP3 Downloader respects copyright. If you believe content processed through this service infringes your rights, use the form below or email us. We remove or disable access to infringing material and may suspend repeat infringers.",
     "contactTitle": "Contact",
     "contactText": "For copyright notices, email {email}. Include the information listed below so we can act quickly.",
     "formOnly": "Use the form below. Your notice is stored for review by the operator. If an email address is published here later, you may also use it.",
@@ -197,8 +197,8 @@
   },
   "footer": {
     "disclaimer": "Not affiliated with YouTube or Google.",
-    "legalNote": "FreeTune supports only Creative Commons Attribution content or content you own or have permission to download. You are responsible for your use of downloaded files.",
-    "rights": "© {year} FreeTune. All rights reserved.",
+    "legalNote": "MP3 Downloader supports only Creative Commons Attribution content or content you own or have permission to download. You are responsible for your use of downloaded files.",
+    "rights": "© {year} MP3 Downloader. All rights reserved.",
     "builtFor": "Built for lawful audio archiving."
   },
   "ads": {
@@ -210,6 +210,6 @@
   "notFound": {
     "title": "Page not found",
     "text": "The page you are looking for does not exist or was moved.",
-    "back": "Back to FreeTune"
+    "back": "Back to MP3 Downloader"
   }
 }

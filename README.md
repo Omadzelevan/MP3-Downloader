@@ -1,10 +1,10 @@
-# FreeTune
+# MP3 Downloader
 
-FreeTune is a self-hosted, mobile-first web app that converts **one YouTube video at a time** into an MP3 or M4A audio file — but only when YouTube marks the video as **Creative Commons Attribution (CC BY)**, or when the person submitting it owns the content or has the rights holder's permission.
+MP3 Downloader is a self-hosted, mobile-first web app that converts **one YouTube video at a time** into an MP3 or M4A audio file — but only when YouTube marks the video as **Creative Commons Attribution (CC BY)**, or when the person submitting it owns the content or has the rights holder's permission.
 
 It is not a general-purpose YouTube downloader. There is no bypass of paywalls, DRM, age gates, geo-blocks, or access controls, and the app never accepts playlists, live streams, or videos longer than 20 minutes.
 
-> **FreeTune is not affiliated with YouTube or Google.** YouTube is a trademark of Google LLC.
+> **MP3 Downloader is not affiliated with YouTube or Google.** YouTube is a trademark of Google LLC.
 
 ---
 
@@ -53,7 +53,7 @@ It is not a general-purpose YouTube downloader. There is no bypass of paywalls, 
 
 ## Legal model
 
-FreeTune enforces a two-path model:
+MP3 Downloader enforces a two-path model:
 
 1. **CC BY content.** YouTube's `license` metadata must match `Creative Commons Attribution…`. The file gets a CC BY attribution block embedded in its metadata.
 2. **Owner / permission.** If the license is anything else (standard YouTube license, another CC variant, or unknown), the user must affirmatively confirm that they own the video or have the rights holder's permission. That confirmation, the video ID, the license metadata, and an HMAC of the IP are logged before the job is queued.
@@ -560,7 +560,7 @@ Requires `Content-Type: application/json` and a same-origin browser request. Fie
 - Rate limiting is per hashed IP, so shared NATs share a quota.
 - Ownership confirmation is self-declared; it is an audit trail, not verification.
 - yt-dlp and YouTube change frequently. Keep yt-dlp updated; the Docker build pins a version via `YTDLP_VERSION` and should be rebuilt regularly.
-- Running a public downloader may still violate YouTube's Terms of Service in your jurisdiction. FreeTune minimizes risk but cannot make the underlying activity lawful for every use.
+- Running a public downloader may still violate YouTube's Terms of Service in your jurisdiction. MP3 Downloader minimizes risk but cannot make the underlying activity lawful for every use.
 
 ---
 
@@ -615,7 +615,7 @@ npm run build:worker    # tsup bundle -> dist/worker.cjs
 
 ## Customization before launch
 
-1. **Operator identity.** Replace “FreeTune operator” in `src/content/legal/en.ts` and `src/content/legal/ka.ts` with your legal entity, address, and contact email. Update `DMCA_EMAIL`.
+1. **Operator identity.** Replace “MP3 Downloader operator” in `src/content/legal/en.ts` and `src/content/legal/ka.ts` with your legal entity, address, and contact email. Update `DMCA_EMAIL`.
 2. **Governing law.** The Terms currently name Georgia (Tbilisi courts) as a concrete default. Change this to your jurisdiction with a lawyer.
 3. **Branding.** `src/components/logo.tsx`, `src/app/globals.css`, `public/favicon.svg`, and the metadata block in `src/app/[locale]/layout.tsx`.
 4. **Domain.** `SITE_URL`, the `Caddyfile` `DOMAIN`, and Cloudflare DNS.
@@ -725,4 +725,4 @@ The repository includes a complete `Dockerfile`, `docker-compose.yml`, and `Cadd
 
 ## License
 
-The application code is provided as-is for self-hosting. You are responsible for the content you process, for complying with YouTube's Terms of Service and copyright law, and for customizing the legal pages for your jurisdiction. FreeTune is not affiliated with YouTube or Google.
+The application code is provided as-is for self-hosting. You are responsible for the content you process, for complying with YouTube's Terms of Service and copyright law, and for customizing the legal pages for your jurisdiction. MP3 Downloader is not affiliated with YouTube or Google.

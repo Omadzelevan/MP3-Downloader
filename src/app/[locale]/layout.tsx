@@ -37,10 +37,10 @@ export async function generateMetadata({
     metadataBase,
     title: {
       default: t('title'),
-      template: '%s · FreeTune'
+      template: '%s · MP3 Downloader'
     },
     description: t('description'),
-    applicationName: 'FreeTune',
+    applicationName: 'MP3 Downloader',
     icons: {
       icon: '/favicon.svg',
       shortcut: '/favicon.svg'
@@ -55,7 +55,7 @@ export async function generateMetadata({
     },
     openGraph: {
       type: 'website',
-      siteName: 'FreeTune',
+      siteName: 'MP3 Downloader',
       title: t('title'),
       description: t('description'),
       locale

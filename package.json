@@ -1,5 +1,5 @@
 {
-  "name": "freetune",
+  "name": "mp3-downloader",
   "version": "1.0.0",
   "private": true,
   "description": "Download audio from Creative Commons or authorized YouTube videos.",

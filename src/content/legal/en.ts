@@ -5,13 +5,13 @@ export const legalContentEn: LegalContent = {
     title: 'Terms of Service',
     updated: '2026-12-09',
     intro:
-      'These Terms of Service ("Terms") govern your access to and use of FreeTune (the "Service"). By using the Service, you agree to these Terms. If you do not agree, do not use the Service.',
+      'These Terms of Service ("Terms") govern your access to and use of MP3 Downloader (the "Service"). By using the Service, you agree to these Terms. If you do not agree, do not use the Service.',
     sections: [
       {
-        heading: '1. What FreeTune does',
+        heading: '1. What MP3 Downloader does',
         paragraphs: [
-          'FreeTune converts the audio track of a single YouTube video into an MP3 or M4A file. Before a download is allowed, the Service reads the license metadata that YouTube publishes for the video. If YouTube reports the video as Creative Commons Attribution (CC BY), the download may proceed. If it does not, the download may proceed only after you affirm that you own the content or have the rights holder\u2019s permission.',
-          'FreeTune is not a YouTube downloader for arbitrary content, is not affiliated with YouTube or Google, and does not provide tools to bypass technical protection measures, paywalls, geoblocks, or access controls.'
+          'MP3 Downloader converts the audio track of a single YouTube video into an MP3 or M4A file. Before a download is allowed, the Service reads the license metadata that YouTube publishes for the video. If YouTube reports the video as Creative Commons Attribution (CC BY), the download may proceed. If it does not, the download may proceed only after you affirm that you own the content or have the rights holder\u2019s permission.',
+          'MP3 Downloader is not a YouTube downloader for arbitrary content, is not affiliated with YouTube or Google, and does not provide tools to bypass technical protection measures, paywalls, geoblocks, or access controls.'
         ]
       },
       {
@@ -128,12 +128,12 @@ export const legalContentEn: LegalContent = {
     title: 'Privacy Policy',
     updated: '2026-12-09',
     intro:
-      'This Privacy Policy explains what FreeTune collects, why we collect it, how long we keep it, and the choices you have. We designed the Service to collect as little personal data as possible.',
+      'This Privacy Policy explains what MP3 Downloader collects, why we collect it, how long we keep it, and the choices you have. We designed the Service to collect as little personal data as possible.',
     sections: [
       {
         heading: '1. Controller and scope',
         paragraphs: [
-          'FreeTune is operated by the FreeTune operator ("we," "us"). This policy applies to the website, API, and download service. It does not apply to YouTube or other third-party services you use. The operator\u2019s contact details are available on the Copyright / DMCA page.'
+          'MP3 Downloader is operated by the MP3 Downloader operator ("we," "us"). This policy applies to the website, API, and download service. It does not apply to YouTube or other third-party services you use. The operator\u2019s contact details are available on the Copyright / DMCA page.'
         ]
       },
       {
@@ -232,7 +232,7 @@ export const legalContentEn: LegalContent = {
     title: 'Copyright & DMCA Policy',
     updated: '2026-12-09',
     intro:
-      'FreeTune respects intellectual property rights and expects users to do the same. This page explains how to report allegedly infringing material and how we handle notices. It applies to content processed through FreeTune, not to content hosted on YouTube.',
+      'MP3 Downloader respects intellectual property rights and expects users to do the same. This page explains how to report allegedly infringing material and how we handle notices. It applies to content processed through MP3 Downloader, not to content hosted on YouTube.',
     sections: [
       {
         heading: '1. Designated contact',
@@ -255,7 +255,7 @@ export const legalContentEn: LegalContent = {
       {
         heading: '3. What happens after a notice',
         paragraphs: [
-          'We review notices for completeness and validity. If a notice is valid, we will remove or disable access to the identified material as soon as reasonably practicable, typically within 5 business days. Because FreeTune automatically deletes converted files after approximately 30 minutes, the material may already be gone. We may preserve relevant records and notify the affected user where appropriate.',
+          'We review notices for completeness and validity. If a notice is valid, we will remove or disable access to the identified material as soon as reasonably practicable, typically within 5 business days. Because MP3 Downloader automatically deletes converted files after approximately 30 minutes, the material may already be gone. We may preserve relevant records and notify the affected user where appropriate.',
           'We may decline requests that are incomplete, abusive, overbroad, or that target content we are not hosting. We are not a hosting platform for YouTube videos and cannot remove content from YouTube; contact YouTube for that.'
         ]
       },
@@ -281,7 +281,7 @@ export const legalContentEn: LegalContent = {
       {
         heading: '7. User responsibility',
         paragraphs: [
-          'FreeTune relies on license metadata and user confirmations. A CC BY license permits reuse only with attribution and in compliance with its terms. If a video is not CC BY, the user must own it or have the rights holder\u2019s permission. Users are responsible for their downloads and for any subsequent use.'
+          'MP3 Downloader relies on license metadata and user confirmations. A CC BY license permits reuse only with attribution and in compliance with its terms. If a video is not CC BY, the user must own it or have the rights holder\u2019s permission. Users are responsible for their downloads and for any subsequent use.'
         ]
       },
       {

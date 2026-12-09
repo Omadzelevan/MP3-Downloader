@@ -57,7 +57,7 @@ export async function convertToAudio(input: {
     '-metadata',
     `artist=${channel}`,
     '-metadata',
-    'album=FreeTune',
+    'album=MP3 Downloader',
     '-metadata',
     `album_artist=${channel}`,
     '-metadata',
@@ -67,7 +67,7 @@ export async function convertToAudio(input: {
     '-metadata',
     `copyright=${licenseLabel}`,
     '-metadata',
-    `encoder=FreeTune`,
+    `encoder=MP3 Downloader`,
     '-metadata',
     `purl=${input.sourceUrl}`
   ];

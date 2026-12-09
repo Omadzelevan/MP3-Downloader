@@ -34,7 +34,7 @@ function buildReference(): string {
 
 function buildEmailText(record: DmcaNoticeRecord): string {
   return [
-    `FreeTune copyright notice ${record.reference}`,
+    `MP3 Downloader copyright notice ${record.reference}`,
     '',
     `Received: ${record.receivedAt}`,
     `Name: ${record.name}`,
@@ -73,10 +73,10 @@ async function sendEmail(record: DmcaNoticeRecord): Promise<boolean> {
   });
 
   await transport.sendMail({
-    from: env.dmcaFromEmail || 'FreeTune <no-reply@freetune.local>',
+    from: env.dmcaFromEmail || 'MP3 Downloader <no-reply@mp3-downloader.local>',
     to: env.dmcaEmail,
     replyTo: record.email,
-    subject: `[FreeTune DMCA] ${record.reference}`,
+    subject: `[MP3 Downloader DMCA] ${record.reference}`,
     text: buildEmailText(record)
   });
   return true;

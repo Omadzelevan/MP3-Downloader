@@ -6,7 +6,7 @@ export function Logo() {
     <Link
       href="/"
       className="group inline-flex items-center gap-2.5 rounded-xl focus-visible:ring-2 focus-visible:ring-cyan-500"
-      aria-label="FreeTune"
+      aria-label="MP3 Downloader"
     >
       <span className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-teal-600 text-white shadow-lg shadow-cyan-600/25">
         <AudioLines className="h-5 w-5" aria-hidden="true" />

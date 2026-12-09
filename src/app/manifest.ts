@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'FreeTune',
-    short_name: 'FreeTune',
+    name: 'MP3 Downloader',
+    short_name: 'MP3 Downloader',
     description:
       'Lawful audio downloads from Creative Commons Attribution or authorized YouTube videos.',
     start_url: '/',
